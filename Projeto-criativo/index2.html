@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Game Store Section</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+    }
+
+    body {
+        background-color: #f8f8fb;
+        padding: 40px 20px;
+        color: #222;
+    }
+
+    .section {
+        max-width: 1100px;
+        margin: 0 auto;
+    }
+
+    /* ===== Títulos ===== */
+    .section-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+
+    .section-header h2 {
+        font-size: 22px;
+        font-weight: 600;
+    }
+
+    .see-all {
+        color: #3d5afe;
+        font-weight: 500;
+        text-decoration: none;
+        font-size: 14px;
+    }
+
+    /* ===== Genres ===== */
+    .genres {
+        display: flex;
+        gap: 15px;
+        flex-wrap: wrap;
+        margin-bottom: 50px;
+    }
+
+    .genre-card {
+        width: 150px;
+        height: 90px;
+        border-radius: 10px;
+        overflow: hidden;
+        position: relative;
+        cursor: pointer;
+        flex-shrink: 0;
+    }
+
+    .genre-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        filter: brightness(70%);
+        transition: 0.3s;
+    }
+
+    .genre-card:hover img {
+        filter: brightness(85%);
+    }
+
+    .genre-card span {
+        position: absolute;
+        bottom: 8px;
+        left: 12px;
+        color: #fff;
+        font-weight: 500;
+        font-size: 14px;
+    }
+
+    /* ===== Best Sellers ===== */
+    .games {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .game-card {
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+        overflow: hidden;
+        width: 230px;
+        transition: 0.3s;
+    }
+
+    .game-card:hover {
+        transform: translateY(-4px);
+    }
+
+    .game-card img {
+        width: 100%;
+        height: 140px;
+        object-fit: cover;
+    }
+
+    .game-info {
+        padding: 12px 14px;
+    }
+
+    .game-info h3 {
+        font-size: 15px;
+        font-weight: 600;
+        margin-bottom: 6px;
+    }
+
+    .price {
+        font-size: 14px;
+        color: #3d5afe;
+        font-weight: 500;
+    }
+
+    .old-price {
+        color: #999;
+        font-size: 13px;
+        text-decoration: line-through;
+        margin-left: 8px;
+    }
+
+    .discount {
+        background: #ff5b5b;
+        color: #fff;
+        font-size: 11px;
+        padding: 2px 5px;
+        border-radius: 4px;
+        margin-right: 6px;
+    }
+
+    .free {
+        background: #eef1ff;
+        color: #3d5afe;
+        font-size: 12px;
+        padding: 3px 8px;
+        border-radius: 6px;
+        display: inline-block;
+        margin-top: 3px;
+    }
+
+    @media (max-width: 768px) {
+        .genres, .games {
+            justify-content: center;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="section">
+    <!-- ===== Games Genres ===== -->
+    <div class="section-header">
+        <h2>Games Genres</h2>
+        <a href="#" class="see-all">See all genres</a>
+    </div>
+
+    <div class="genres">
+        <div class="genre-card"><img src="https://i.imgur.com/X0KvxJx.jpeg" alt=""><span>Strategy</span></div>
+        <div class="genre-card"><img src="https://i.imgur.com/NTv7pLi.jpeg" alt=""><span>FPS</span></div>
+        <div class="genre-card"><img src="https://i.imgur.com/4fZ3o9x.jpeg" alt=""><span>RPG</span></div>
+        <div class="genre-card"><img src="https://i.imgur.com/sx9GbVx.jpeg" alt=""><span>Puzzle</span></div>
+        <div class="genre-card"><img src="https://i.imgur.com/p3CYcAn.jpeg" alt=""><span>Role Playing</span></div>
+        <div class="genre-card"><img src="https://i.imgur.com/6DbNKTV.jpeg" alt=""><span>Sports</span></div>
+    </div>
+
+    <!-- ===== Best Seller Games ===== -->
+    <div class="section-header">
+        <h2>Best Seller Games</h2>
+    </div>
+
+    <div class="games">
+        <!-- Game 1 -->
+        <div class="game-card">
+            <img src="https://i.imgur.com/zH7bWZQ.jpeg" alt="Minecraft">
+            <div class="game-info">
+                <h3>Minecraft</h3>
+                <span class="price">Rp 260.000</span>
+            </div>
+        </div>
+
+        <!-- Game 2 -->
+        <div class="game-card">
+            <img src="https://i.imgur.com/HzKHPZj.jpeg" alt="Asphalt 9">
+            <div class="game-info">
+                <h3>Asphalt 9: Legends</h3>
+                <span class="free">Free Download</span>
+            </div>
+        </div>
+
+        <!-- Game 3 -->
+        <div class="game-card">
+            <img src="https://i.imgur.com/dHyex0b.jpeg" alt="The Witcher 3">
+            <div class="game-info">
+                <h3>The Witcher 3</h3>
+                <span class="price">Rp 420.000</span>
+                <span class="discount">25%</span>
+                <span class="old-price">Rp 590.000</span>
+            </div>
+        </div>
+
+        <!-- Game 4 -->
+        <div class="game-card">
+            <img src="https://i.imgur.com/MphQY1Z.jpeg" alt="Surviving Mars">
+            <div class="game-info">
+                <h3>Surviving Mars</h3>
+                <span class="price">Rp 440.000</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
